@@ -1,0 +1,29 @@
+{
+  "name": "branch-performance-dashboard-demo",
+  "version": "1.0.0",
+  "description": "Demo multi-branch performance dashboard (fictional data)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "generate-data": "node scripts/generate-sample-data.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "chart.js": "^4.6.3",
+    "jspdf": "^4.2.1",
+    "react": "^18.3.1",
+    "react-chartjs-2": "^6.0.1",
+    "react-dom": "^18.3.1",
+    "read-excel-file": "^9.3.29"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.33",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.4",
+    "write-excel-file": "^4.1.18"
+  },
+  "private": true
+}
