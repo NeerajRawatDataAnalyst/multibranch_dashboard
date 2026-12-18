@@ -61,8 +61,9 @@ The build is a static site, so any static host works, all on free tiers:
 
 - **Vercel**: import the GitHub repo; framework "Vite", build `npm run build`, output `dist`.
 - **Netlify**: same settings, or drag the `dist` folder onto app.netlify.com/drop.
-- **GitHub Pages**: push to `main` and set *Settings → Pages → Source* to **GitHub Actions**. The included
-  workflow (`.github/workflows/deploy-pages.yml`) builds and deploys it.
+- **GitHub Pages**: the included workflow (`.github/workflows/deploy-pages.yml`) builds the site on every
+  push to `main` and publishes it to the `gh-pages` branch. One-time setup: *Settings → Pages → Source*
+  **Deploy from a branch**, branch **gh-pages**, folder **/ (root)**, then **Save**.
 
 ## Demo vs production build
 
